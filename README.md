@@ -55,8 +55,10 @@
   }
 }
 
-#
-##
+```
+
+---
+---
 
 # Security & Login Architecture Baseline (`Program.cs`)
 
